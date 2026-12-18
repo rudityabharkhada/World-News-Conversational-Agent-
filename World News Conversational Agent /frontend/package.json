@@ -1,0 +1,25 @@
+{
+  "name": "world-news-agent-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "axios": "latest",
+    "globe.gl": "latest",
+    "lucide-react": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "react-globe.gl": "latest",
+    "three": "latest",
+    "@auth0/auth0-react": "latest"
+  },
+  "devDependencies": {
+    "vite": "latest"
+  }
+}
